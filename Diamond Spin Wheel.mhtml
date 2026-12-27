@@ -1,0 +1,152 @@
+From: <Saved by Blink>
+Snapshot-Content-Location: http://localhost/diamond_spin/
+Subject: Diamond Spin Wheel
+Date: Sun, 27 Dec 2026 10:39:13 GMT
+MIME-Version: 1.0
+Content-Type: multipart/related;
+	type="text/html";
+	boundary="----MultipartBoundary--KrLqjEbz3W2TO1dT3bm8XYp8KDsYHsSoIi36REQwzD----"
+
+
+------MultipartBoundary--KrLqjEbz3W2TO1dT3bm8XYp8KDsYHsSoIi36REQwzD----
+Content-Type: text/html
+Content-ID: <frame-DAC40336D613901413CAB73DF9E43D3A@mhtml.blink>
+Content-Transfer-Encoding: quoted-printable
+Content-Location: http://localhost/diamond_spin/
+
+<!DOCTYPE html><html lang=3D"en"><head><meta http-equiv=3D"Content-Type" co=
+ntent=3D"text/html; charset=3DUTF-8"><link rel=3D"stylesheet" type=3D"text/=
+css" href=3D"cid:css-5a8ce966-f0de-4218-b901-f48ff2aaa511@mhtml.blink" />
+
+
+<meta name=3D"viewport" content=3D"width=3Ddevice-width, initial-scale=3D1.=
+0">
+
+<title>Diamond Spin Wheel</title>
+
+
+</head>
+
+<body>
+
+<div class=3D"container">
+
+    <h1>=F0=9F=92=8E Diamond Spin</h1>
+
+    <p>Enter Player Details</p>
+
+    <input type=3D"text" id=3D"name" placeholder=3D"Enter Player Name" maxl=
+ength=3D"100">
+
+    <input type=3D"text" id=3D"uid" placeholder=3D"Enter Game UID" maxlengt=
+h=3D"100">
+
+    <div class=3D"wheel-area">
+
+        <div class=3D"pointer"></div>
+
+        <div id=3D"wheel">
+
+            <div class=3D"prize" style=3D"--angle:22.5deg">25 =F0=9F=92=8E<=
+/div>
+            <div class=3D"prize" style=3D"--angle:67.5deg">50 =F0=9F=92=8E<=
+/div>
+            <div class=3D"prize" style=3D"--angle:112.5deg">100 =F0=9F=92=
+=8E</div>
+            <div class=3D"prize" style=3D"--angle:157.5deg">500 =F0=9F=92=
+=8E</div>
+            <div class=3D"prize" style=3D"--angle:202.5deg">1000 =F0=9F=92=
+=8E</div>
+            <div class=3D"prize" style=3D"--angle:247.5deg">TRY AGAIN</div>
+            <div class=3D"prize" style=3D"--angle:292.5deg">WEEKLY </div>
+            <div class=3D"prize" style=3D"--angle:337.5deg">MONTHLY </div>
+
+        </div>
+
+        <div class=3D"center">SPIN</div>
+
+    </div>
+
+    <button id=3D"spinBtn">
+        =F0=9F=8E=AF SPIN NOW
+    </button>
+
+    <div id=3D"result"></div>
+
+    <p class=3D"note">
+        Good luck! =F0=9F=92=8E
+    </p>
+
+</div>
+
+
+
+
+
+</body></html>
+------MultipartBoundary--KrLqjEbz3W2TO1dT3bm8XYp8KDsYHsSoIi36REQwzD----
+Content-Type: text/css
+Content-Transfer-Encoding: quoted-printable
+Content-Location: cid:css-5a8ce966-f0de-4218-b901-f48ff2aaa511@mhtml.blink
+
+@charset "utf-8";
+
+* { box-sizing: border-box; }
+
+body { margin: 0px; min-height: 100vh; background: linear-gradient(135deg, =
+rgb(9, 13, 37), rgb(32, 39, 92)); color: white; font-family: Arial, sans-se=
+rif; display: flex; align-items: center; justify-content: center; padding: =
+15px; }
+
+.container { width: 100%; max-width: 460px; text-align: center; background:=
+ rgb(21, 28, 64); padding: 25px 15px; border-radius: 20px; box-shadow: rgba=
+(0, 0, 0, 0.533) 0px 10px 35px; }
+
+h1 { color: rgb(255, 213, 74); }
+
+input { width: 100%; padding: 14px; border: 2px solid rgb(86, 101, 165); bo=
+rder-radius: 10px; font-size: 16px; margin-bottom: 12px; }
+
+.wheel-area { position: relative; width: 340px; height: 340px; max-width: 1=
+00%; margin: 25px auto; }
+
+#wheel { width: 100%; height: 100%; border-radius: 50%; border: 8px solid r=
+gb(255, 213, 74); position: relative; background: conic-gradient(rgb(232, 6=
+2, 140) 0deg, rgb(232, 62, 140) 45deg, rgb(40, 109, 224) 45deg, rgb(40, 109=
+, 224) 90deg, rgb(22, 160, 133) 90deg, rgb(22, 160, 133) 135deg, rgb(237, 1=
+39, 32) 135deg, rgb(237, 139, 32) 180deg, rgb(134, 62, 232) 180deg, rgb(134=
+, 62, 232) 225deg, rgb(231, 76, 60) 225deg, rgb(231, 76, 60) 270deg, rgb(0,=
+ 150, 136) 270deg, rgb(0, 150, 136) 315deg, rgb(156, 39, 176) 315deg, rgb(1=
+56, 39, 176) 360deg); transition: transform 5s cubic-bezier(0.12, 0.75, 0.1=
+5, 1); box-shadow: rgba(255, 213, 74, 0.533) 0px 0px 20px; }
+
+.prize { position: absolute; top: 50%; left: 50%; width: 78px; text-align: =
+center; font-weight: bold; font-size: 12px; color: white; text-shadow: blac=
+k 1px 2px 4px; transform: translate(-50%, -50%)
+        rotate(var(--angle))
+        translateY(-119px)
+        rotate(calc(-1 * var(--angle))); }
+
+.pointer { position: absolute; z-index: 5; top: -13px; left: 50%; transform=
+: translateX(-50%); width: 0px; height: 0px; border-left: 18px solid transp=
+arent; border-right: 18px solid transparent; border-top: 35px solid rgb(255=
+, 213, 74); }
+
+.center { position: absolute; z-index: 4; width: 65px; height: 65px; backgr=
+ound: rgb(255, 213, 74); color: rgb(21, 28, 64); border: 5px solid white; b=
+order-radius: 50%; top: 50%; left: 50%; transform: translate(-50%, -50%); d=
+isplay: flex; justify-content: center; align-items: center; font-weight: bo=
+ld; }
+
+button { width: 100%; padding: 15px; border-width: medium; border-style: no=
+ne; border-color: currentcolor; border-image: none; border-radius: 10px; ba=
+ckground: linear-gradient(90deg, rgb(255, 213, 74), rgb(255, 159, 28)); col=
+or: rgb(21, 28, 64); font-size: 19px; font-weight: bold; cursor: pointer; }
+
+button:disabled { opacity: 0.5; cursor: not-allowed; }
+
+#result { margin-top: 20px; font-size: 19px; color: rgb(255, 213, 74); font=
+-weight: bold; line-height: 1.7; overflow-wrap: anywhere; }
+
+.note { font-size: 13px; color: rgb(185, 194, 237); }
+------MultipartBoundary--KrLqjEbz3W2TO1dT3bm8XYp8KDsYHsSoIi36REQwzD------
